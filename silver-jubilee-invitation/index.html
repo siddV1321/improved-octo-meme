@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#062c25">
+  <meta name="description" content="A Silver Jubilee celebration — Mr. Sharad Prabhat & Mrs. Shilpi Arya. 1 December 2026.">
+  <title>Silver Jubilee | Sharad & Shilpi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <header class="topbar">
+    <a class="monogram" href="#scene-1" aria-label="Back to beginning">S<span>&</span>S</a>
+    <div class="topbar-label">A SILVER JUBILEE CELEBRATION</div>
+    <button class="sound-toggle" id="soundToggle" type="button" aria-label="Toggle ambient sound" title="Ambient sound is off">♫ <span>Sound off</span></button>
+  </header>
+
+  <main id="invitation">
+    <section class="scene hero active" id="scene-1" data-scene="1">
+      <div class="ornament ornament-top">✦　❧　✦</div>
+      <p class="eyebrow reveal">A CELEBRATION OF A LIFETIME</p>
+      <h1 class="display reveal delay-1">A beautiful<br><em>journey of love</em></h1>
+      <div class="gold-rule reveal delay-2"><i></i></div>
+      <p class="support reveal delay-3">An evening to cherish. A lifetime to celebrate.</p>
+      <div class="scroll-cue"><span></span>SCROLL TO BEGIN</div>
+      <div class="corner corner-bl"></div><div class="corner corner-br"></div>
+    </section>
+
+    <section class="scene jubilee" id="scene-2" data-scene="2">
+      <div class="ornament">✧　✦　✧</div>
+      <p class="eyebrow reveal">TWENTY-FIVE YEARS</p>
+      <div class="number-wrap reveal delay-1"><span class="number">25</span><span class="years">YEARS</span></div>
+      <h2 class="section-title reveal delay-2">Silver Jubilee</h2>
+      <p class="support reveal delay-3">Of love, laughter & togetherness</p>
+      <div class="gold-rule"><i></i></div>
+    </section>
+
+    <section class="scene couple" id="scene-3" data-scene="3">
+      <p class="eyebrow reveal">CELEBRATING THE JOURNEY OF</p>
+      <div class="couple-frame reveal delay-1">
+        <div class="frame-flourish">❧</div>
+        <h2 class="names">Mr. Sharad Prabhat<br><span>&</span><br>Mrs. Shilpi Arya</h2>
+        <div class="frame-flourish bottom">❧</div>
+      </div>
+      <p class="support reveal delay-2">25 years · One beautiful story</p>
+    </section>
+
+    <section class="scene details" id="scene-4" data-scene="4">
+      <p class="eyebrow reveal">KINDLY SAVE THE DATE</p>
+      <h2 class="date reveal delay-1">01 <span>DECEMBER</span> 2026</h2>
+      <div class="gold-rule"><i></i></div>
+      <p class="time reveal delay-2">7:00 PM <span>ONWARDS</span></p>
+      <div class="venue-card reveal delay-3">
+        <span class="venue-icon">✧</span>
+        <h3>Hotel Jagvi Banquets<br>& Restaurant</h3>
+        <p>Etawah, Uttar Pradesh, India</p>
+      </div>
+      <a class="map-link reveal delay-3" href="https://www.google.com/maps/search/?api=1&query=Hotel+Jagvi+Banquets+%26+Restaurant+Etawah+Uttar+Pradesh" target="_blank" rel="noopener">VIEW VENUE ON MAP ↗</a>
+    </section>
+
+    <section class="scene final" id="scene-5" data-scene="5">
+      <div class="final-frame">
+        <div class="ornament">✦　❧　✦</div>
+        <p class="eyebrow reveal">WITH LOVE, WE INVITE YOU</p>
+        <h2 class="final-title reveal delay-1">Join our<br><em>celebration</em></h2>
+        <p class="final-copy reveal delay-2">Your presence will make our celebration more special.</p>
+        <div class="final-details reveal delay-2">
+          <strong>01 DECEMBER 2026</strong>
+          <span>7:00 PM ONWARDS</span>
+          <span>Hotel Jagvi Banquets & Restaurant</span>
+          <span>Etawah, Uttar Pradesh</span>
+        </div>
+        <div class="qr-placeholder reveal delay-3">
+          <div class="qr-inner">MAP<br>QR</div>
+          <small>OFFICIAL MAP QR CODE<br>TO BE ADDED</small>
+        </div>
+        <p class="rsvp reveal delay-3">RSVP <a href="tel:9410851292">9410851292</a></p>
+        <div class="ornament bottom-ornament">✧　✦　✧</div>
+      </div>
+      <button class="replay" id="replayButton" type="button">↻ &nbsp; REPLAY INVITATION</button>
+    </section>
+  </main>
+
+  <nav class="scene-nav" aria-label="Invitation scenes">
+    <button class="nav-dot selected" data-target="scene-1" aria-label="Scene 1"></button>
+    <button class="nav-dot" data-target="scene-2" aria-label="Scene 2"></button>
+    <button class="nav-dot" data-target="scene-3" aria-label="Scene 3"></button>
+    <button class="nav-dot" data-target="scene-4" aria-label="Scene 4"></button>
+    <button class="nav-dot" data-target="scene-5" aria-label="Scene 5"></button>
+  </nav>
+  <script src="script.js"></script>
+</body>
+</html>
